@@ -1280,7 +1280,7 @@ window.AC_DATA={
 "group": "고멤 아카데미",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "done"
 },
 "conceptImg": "img/concept/U031.jpg",
