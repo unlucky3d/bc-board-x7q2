@@ -1,5 +1,5 @@
 window.AC_DATA={
-"updated": "2026-11-28 16:35",
+"updated": "2026-11-29 14:00",
 "factions": [
 {
 "id": "F01",
@@ -1082,6 +1082,7 @@ window.AC_DATA={
 "memoRound": 8
 },
 {
+"weapon3dImg": "img/w3d/U026.jpg",
 "id": "U026",
 "name": "비챤",
 "cost": 3,
@@ -1255,6 +1256,7 @@ window.AC_DATA={
 "memoRound": 2
 },
 {
+"weapon3dImg": "img/w3d/U031_v2.jpg",
 "id": "U031",
 "name": "진희",
 "cost": 2,
@@ -1602,6 +1604,7 @@ window.AC_DATA={
 "memoRound": 3
 },
 {
+"weapon3dImg": "img/w3d/U041_v2.jpg",
 "id": "U041",
 "name": "성기사샬롯",
 "cost": 2,
@@ -1708,6 +1711,7 @@ window.AC_DATA={
 "memoRound": 1
 },
 {
+"weapon3dImg": "img/w3d/U044.jpg",
 "id": "U044",
 "name": "코드네임 로즈",
 "cost": 5,
@@ -2157,6 +2161,7 @@ window.AC_DATA={
 "note": ""
 },
 {
+"weapon3dImg": "img/w3d/U057_v2.jpg",
 "id": "U057",
 "name": "텐롱빙",
 "cost": 3,
@@ -2576,6 +2581,7 @@ window.AC_DATA={
 "memoRound": 1
 },
 {
+"weapon3dImg": "img/w3d/U069_v2.jpg",
 "id": "U069",
 "name": "에스더",
 "cost": 1,
@@ -2718,6 +2724,7 @@ window.AC_DATA={
 "memoRound": 2
 },
 {
+"weapon3dImg": "img/w3d/U073_v2.jpg",
 "id": "U073",
 "name": "메룩",
 "cost": 1,
