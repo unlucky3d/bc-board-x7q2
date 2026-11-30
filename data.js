@@ -1,5 +1,5 @@
 window.AC_DATA={
-"updated": "2026-11-30 18:30",
+"updated": "2026-11-30 19:20",
 "factions": [
 {
 "id": "F01",
