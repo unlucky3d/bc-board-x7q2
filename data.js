@@ -1,5 +1,5 @@
 window.AC_DATA={
-"updated": "2026-11-30 19:50",
+"updated": "2026-12-02 10:25",
 "factions": [
 {
 "id": "F01",
@@ -240,7 +240,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U001.jpg",
@@ -275,7 +275,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U002.jpg",
@@ -344,7 +344,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U004.jpg",
@@ -379,7 +379,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U005.jpg",
@@ -449,7 +449,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U007.jpg",
@@ -518,7 +518,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U009.jpg",
@@ -588,7 +588,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U011.jpg",
@@ -623,7 +623,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U012.jpg",
@@ -657,7 +657,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U013.jpg",
@@ -691,7 +691,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U014.jpg",
@@ -726,7 +726,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U015.jpg",
@@ -761,7 +761,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U016.jpg",
@@ -796,7 +796,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U017.jpg",
@@ -831,7 +831,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U018.jpg",
@@ -866,7 +866,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U019.jpg",
@@ -901,7 +901,7 @@ window.AC_DATA={
 "group": "고멤 클래식",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U020.jpg",
@@ -936,7 +936,7 @@ window.AC_DATA={
 "group": "이세계아이돌",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U021.jpg",
@@ -971,7 +971,7 @@ window.AC_DATA={
 "group": "이세계아이돌",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U022.jpg",
@@ -1072,7 +1072,7 @@ window.AC_DATA={
 "group": "이세계아이돌",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U025.jpg",
@@ -1177,7 +1177,7 @@ window.AC_DATA={
 "group": "고멤 아카데미",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U028.jpg",
@@ -1211,7 +1211,7 @@ window.AC_DATA={
 "group": "고멤 아카데미",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U029.jpg",
@@ -1246,7 +1246,7 @@ window.AC_DATA={
 "group": "고멤 아카데미",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U030.jpg",
@@ -1319,7 +1319,7 @@ window.AC_DATA={
 "group": "고멤 아카데미",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U032.jpg",
@@ -1388,7 +1388,7 @@ window.AC_DATA={
 "group": "고멤 아카데미",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U034.jpg",
@@ -1456,7 +1456,7 @@ window.AC_DATA={
 "group": "고멤 아카데미",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U036.jpg",
@@ -1491,7 +1491,7 @@ window.AC_DATA={
 "group": "고멤 아카데미",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U037.jpg",
@@ -1559,7 +1559,7 @@ window.AC_DATA={
 "group": "고멤 아카데미",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U039.jpg",
@@ -1594,7 +1594,7 @@ window.AC_DATA={
 "group": "고멤 아카데미",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U040.jpg",
@@ -1666,7 +1666,7 @@ window.AC_DATA={
 "group": "고멤 아카데미",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U042.jpg",
@@ -1701,7 +1701,7 @@ window.AC_DATA={
 "group": "고멤 하드코어",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U043.jpg",
@@ -1773,7 +1773,7 @@ window.AC_DATA={
 "group": "고멤 하드코어",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U045.jpg",
@@ -1808,7 +1808,7 @@ window.AC_DATA={
 "group": "고멤 하드코어",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U046.jpg",
@@ -1842,7 +1842,7 @@ window.AC_DATA={
 "group": "고멤 하드코어",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U047.jpg",
@@ -1877,7 +1877,7 @@ window.AC_DATA={
 "group": "고멤 하드코어",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U048.jpg",
@@ -1946,7 +1946,7 @@ window.AC_DATA={
 "group": "고멤 하드코어",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U050.jpg",
@@ -1981,7 +1981,7 @@ window.AC_DATA={
 "group": "고멤 하드코어",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U051.jpg",
@@ -2016,7 +2016,7 @@ window.AC_DATA={
 "group": "고멤 하드코어",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U052.jpg",
@@ -2051,7 +2051,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U053.jpg",
@@ -2086,7 +2086,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U054.jpg",
@@ -2257,7 +2257,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U059.jpg",
@@ -2292,7 +2292,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U060.jpg",
@@ -2327,7 +2327,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U061.jpg",
@@ -2361,7 +2361,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U062.jpg",
@@ -2431,7 +2431,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U064.jpg",
@@ -2465,7 +2465,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "done"
 },
 "conceptImg": "img/concept/U065.jpg",
@@ -2501,7 +2501,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U066.jpg",
@@ -2536,7 +2536,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U067.jpg",
@@ -2571,7 +2571,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U068.jpg",
@@ -2643,7 +2643,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U070.jpg",
@@ -2678,7 +2678,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U071.jpg",
@@ -2786,7 +2786,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U074.jpg",
@@ -2821,7 +2821,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U075.jpg",
@@ -2856,7 +2856,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U076.jpg",
@@ -2891,7 +2891,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U077.jpg",
@@ -2926,7 +2926,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U078.jpg",
@@ -2961,7 +2961,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U079.jpg",
@@ -2996,7 +2996,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U080.jpg",
@@ -3100,7 +3100,7 @@ window.AC_DATA={
 "group": "하루고멤",
 "st": {
 "char": "done",
-"weapon": "doing",
+"weapon": "done",
 "model": "todo"
 },
 "conceptImg": "img/concept/U083.jpg",
